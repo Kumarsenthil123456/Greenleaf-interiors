@@ -1,0 +1,122 @@
+[debug] [2025-08-15T13:26:00.619Z] ----------------------------------------------------------------------
+[debug] [2025-08-15T13:26:00.621Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\Lenovo\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2025-08-15T13:26:00.621Z] CLI Version:   14.12.1
+[debug] [2025-08-15T13:26:00.622Z] Platform:      win32
+[debug] [2025-08-15T13:26:00.622Z] Node Version:  v22.17.0
+[debug] [2025-08-15T13:26:00.622Z] Time:          Fri Aug 15 2025 18:56:00 GMT+0530 (India Standard Time)
+[debug] [2025-08-15T13:26:00.622Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-08-15T13:26:00.626Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-08-15T13:26:00.626Z] > authorizing via signed-in user (kumarsenthil1023@gmail.com)
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\Users\Lenovo\Desktop\GreenLeaf Interiors\greenleaf-interiors
+
+[debug] [2025-08-15T13:28:07.571Z] ExitPromptError: User force closed the prompt with SIGINT
+    at Interface.sigint (C:\Users\Lenovo\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\@inquirer\core\dist\commonjs\lib\create-prompt.js:101:37)
+    at Interface.emit (node:events:518:28)
+    at Interface.emit (node:domain:489:12)
+    at [_ttyWrite] [as _ttyWrite] (node:internal/readline/interface:1132:18)
+    at ReadStream.onkeypress (node:internal/readline/interface:271:20)
+    at ReadStream.emit (node:events:530:35)
+    at ReadStream.emit (node:domain:489:12)
+    at emitKeys (node:internal/readline/utils:370:14)
+    at emitKeys.next (<anonymous>)
+    at ReadStream.onData (node:internal/readline/emitKeypressEvents:64:36)
+[error] 
+[error] Error: An unexpected error has occurred.
+[debug] [2025-08-15T13:28:40.602Z] ----------------------------------------------------------------------
+[debug] [2025-08-15T13:28:40.604Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\Lenovo\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2025-08-15T13:28:40.604Z] CLI Version:   14.12.1
+[debug] [2025-08-15T13:28:40.605Z] Platform:      win32
+[debug] [2025-08-15T13:28:40.605Z] Node Version:  v22.17.0
+[debug] [2025-08-15T13:28:40.605Z] Time:          Fri Aug 15 2025 18:58:40 GMT+0530 (India Standard Time)
+[debug] [2025-08-15T13:28:40.605Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-08-15T13:28:40.609Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-08-15T13:28:40.609Z] > authorizing via signed-in user (kumarsenthil1023@gmail.com)
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\Users\Lenovo\Desktop\GreenLeaf Interiors\greenleaf-interiors
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] but for now we'll just set up a default project.
+[info] 
+[debug] [2025-08-15T13:29:24.308Z] Checked if tokens are valid: true, expires at: 1755267728432
+[debug] [2025-08-15T13:29:24.309Z] Checked if tokens are valid: true, expires at: 1755267728432
+[debug] [2025-08-15T13:29:24.312Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=100
+[debug] [2025-08-15T13:29:25.401Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2025-08-15T13:29:25.401Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[info] i  Using project real-time-chat-app-5aa1e (Real Time chat app) 
+[info] 
+=== Dataconnect Setup
+[debug] [2025-08-15T13:30:16.507Z] Checked if tokens are valid: true, expires at: 1755267728432
+[debug] [2025-08-15T13:30:16.507Z] Checked if tokens are valid: true, expires at: 1755267728432
+[debug] [2025-08-15T13:30:16.507Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/real-time-chat-app-5aa1e/billingInfo [none]
+[debug] [2025-08-15T13:30:18.419Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/real-time-chat-app-5aa1e/billingInfo 200
+[debug] [2025-08-15T13:30:18.420Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/real-time-chat-app-5aa1e/billingInfo {"name":"projects/real-time-chat-app-5aa1e/billingInfo","projectId":"real-time-chat-app-5aa1e","billingAccountName":"","billingEnabled":false}
+[info] i  dataconnect: ensuring required API sqladmin.googleapis.com is enabled... 
+[debug] [2025-08-15T13:30:18.422Z] Checked if tokens are valid: true, expires at: 1755267728432
+[debug] [2025-08-15T13:30:18.423Z] Checked if tokens are valid: true, expires at: 1755267728432
+[debug] [2025-08-15T13:30:18.423Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/real-time-chat-app-5aa1e/services/sqladmin.googleapis.com [none]
+[debug] [2025-08-15T13:30:18.423Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/real-time-chat-app-5aa1e/services/sqladmin.googleapis.com x-goog-quota-user=projects/real-time-chat-app-5aa1e
+[debug] [2025-08-15T13:30:20.859Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/real-time-chat-app-5aa1e/services/sqladmin.googleapis.com 200
+[debug] [2025-08-15T13:30:20.859Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/real-time-chat-app-5aa1e/services/sqladmin.googleapis.com [omitted]
+[warn] !  dataconnect: missing required API sqladmin.googleapis.com. Enabling now... 
+[debug] [2025-08-15T13:30:20.860Z] Checked if tokens are valid: true, expires at: 1755267728432
+[debug] [2025-08-15T13:30:20.860Z] Checked if tokens are valid: true, expires at: 1755267728432
+[debug] [2025-08-15T13:30:20.860Z] >>> [apiv2][query] POST https://serviceusage.googleapis.com/v1/projects/real-time-chat-app-5aa1e/services/sqladmin.googleapis.com:enable [none]
+[debug] [2025-08-15T13:30:20.860Z] >>> [apiv2][(partial)header] POST https://serviceusage.googleapis.com/v1/projects/real-time-chat-app-5aa1e/services/sqladmin.googleapis.com:enable x-goog-quota-user=projects/real-time-chat-app-5aa1e
+[debug] [2025-08-15T13:30:21.559Z] <<< [apiv2][status] POST https://serviceusage.googleapis.com/v1/projects/real-time-chat-app-5aa1e/services/sqladmin.googleapis.com:enable 200
+[debug] [2025-08-15T13:30:21.559Z] <<< [apiv2][body] POST https://serviceusage.googleapis.com/v1/projects/real-time-chat-app-5aa1e/services/sqladmin.googleapis.com:enable [omitted]
+[info] i  dataconnect: ensuring required API firebasedataconnect.googleapis.com is enabled... 
+[debug] [2025-08-15T13:30:31.584Z] Checked if tokens are valid: true, expires at: 1755267728432
+[debug] [2025-08-15T13:30:31.584Z] Checked if tokens are valid: true, expires at: 1755267728432
+[debug] [2025-08-15T13:30:31.584Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/real-time-chat-app-5aa1e/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-08-15T13:30:31.585Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/real-time-chat-app-5aa1e/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/real-time-chat-app-5aa1e
+[debug] [2025-08-15T13:30:34.109Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/real-time-chat-app-5aa1e/services/firebasedataconnect.googleapis.com 200
+[debug] [2025-08-15T13:30:34.109Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/real-time-chat-app-5aa1e/services/firebasedataconnect.googleapis.com [omitted]
+[warn] !  dataconnect: missing required API firebasedataconnect.googleapis.com. Enabling now... 
+[debug] [2025-08-15T13:30:34.109Z] Checked if tokens are valid: true, expires at: 1755267728432
+[debug] [2025-08-15T13:30:34.109Z] Checked if tokens are valid: true, expires at: 1755267728432
+[debug] [2025-08-15T13:30:34.110Z] >>> [apiv2][query] POST https://serviceusage.googleapis.com/v1/projects/real-time-chat-app-5aa1e/services/firebasedataconnect.googleapis.com:enable [none]
+[debug] [2025-08-15T13:30:34.110Z] >>> [apiv2][(partial)header] POST https://serviceusage.googleapis.com/v1/projects/real-time-chat-app-5aa1e/services/firebasedataconnect.googleapis.com:enable x-goog-quota-user=projects/real-time-chat-app-5aa1e
+[debug] [2025-08-15T13:30:34.773Z] <<< [apiv2][status] POST https://serviceusage.googleapis.com/v1/projects/real-time-chat-app-5aa1e/services/firebasedataconnect.googleapis.com:enable 200
+[debug] [2025-08-15T13:30:34.773Z] <<< [apiv2][body] POST https://serviceusage.googleapis.com/v1/projects/real-time-chat-app-5aa1e/services/firebasedataconnect.googleapis.com:enable [omitted]
+[debug] [2025-08-15T13:30:44.786Z] Checked if tokens are valid: true, expires at: 1755267728432
+[debug] [2025-08-15T13:30:44.787Z] Checked if tokens are valid: true, expires at: 1755267728432
+[debug] [2025-08-15T13:30:44.787Z] >>> [apiv2][query] GET https://firebasedataconnect.googleapis.com/v1/projects/real-time-chat-app-5aa1e/locations/-/services [none]
+[debug] [2025-08-15T13:30:47.694Z] <<< [apiv2][status] GET https://firebasedataconnect.googleapis.com/v1/projects/real-time-chat-app-5aa1e/locations/-/services 200
+[debug] [2025-08-15T13:30:47.694Z] <<< [apiv2][body] GET https://firebasedataconnect.googleapis.com/v1/projects/real-time-chat-app-5aa1e/locations/-/services {}
+[info] +  Wrote dataconnect\dataconnect.yaml 
+[info] +  Wrote dataconnect\schema\schema.gql 
+[info] +  Wrote dataconnect\connector\connector.yaml 
+[info] +  Wrote dataconnect\connector\queries.gql 
+[info] +  Wrote dataconnect\connector\mutations.gql 
+[info] +  Detected WEB app in directory C:\Users\Lenovo\Desktop\GreenLeaf Interiors\greenleaf-interiors 
+[info] i  Detected react app. Enabling react generated SDKs. 
+[info] i  Writing your new SDK configuration to C:\Users\Lenovo\Desktop\GreenLeaf Interiors\greenleaf-interiors\dataconnect\connector/connector.yaml 
+[info] +  Wrote dataconnect\connector\connector.yaml 
+[info] i  dataconnect: downloading dataconnect-emulator-2.11.1.exe... {"metadata":{"emulator":{"name":"dataconnect"},"message":"downloading dataconnect-emulator-2.11.1.exe..."}}
+[debug] [2025-08-15T13:30:51.250Z] >>> [apiv2][query] GET https://storage.googleapis.com/firemat-preview-drop/emulator/dataconnect-emulator-windows-v2.11.1 
+[debug] [2025-08-15T13:30:52.525Z] <<< [apiv2][status] GET https://storage.googleapis.com/firemat-preview-drop/emulator/dataconnect-emulator-windows-v2.11.1 200
+[debug] [2025-08-15T13:30:52.525Z] <<< [apiv2][body] GET https://storage.googleapis.com/firemat-preview-drop/emulator/dataconnect-emulator-windows-v2.11.1 [stream]
+[debug] [2025-08-15T13:31:33.732Z] defaultcredentials: writing to file C:\Users\Lenovo\AppData\Roaming\firebase\kumarsenthil1023_gmail_com_application_default_credentials.json
