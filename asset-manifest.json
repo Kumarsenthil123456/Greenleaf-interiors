@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Greenleaf-interiors/static/css/main.3d05d01e.css",
+    "main.js": "/Greenleaf-interiors/static/js/main.1ebb9e5a.js",
+    "index.html": "/Greenleaf-interiors/index.html",
+    "main.3d05d01e.css.map": "/Greenleaf-interiors/static/css/main.3d05d01e.css.map",
+    "main.1ebb9e5a.js.map": "/Greenleaf-interiors/static/js/main.1ebb9e5a.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3d05d01e.css",
+    "static/js/main.1ebb9e5a.js"
+  ]
+}
